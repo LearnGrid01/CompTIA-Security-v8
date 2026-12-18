@@ -154,6 +154,3 @@ CompTIA and Security+ are trademarks of CompTIA, Inc. This repository and its as
 
 For the best learning experience, use these sample files alongside the corresponding lab exercises in the exam guide.
 
----
-
-**Happy Learning and Good Luck with Your CompTIA Security+ SY0-801 Preparation!**
