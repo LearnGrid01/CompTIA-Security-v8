@@ -1,0 +1,14 @@
+# Authoritative zone for the lab domain
+example.com:53 {
+    bind 127.0.0.1
+    file db.example.com {
+        reload 5s
+    }
+    log
+}
+
+# Forward every other name to public resolvers
+.:53 {
+    bind 127.0.0.1
+    forward . 1.1.1.1 8.8.8.8
+}

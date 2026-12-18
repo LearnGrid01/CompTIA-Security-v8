@@ -1,0 +1,26 @@
+Return-Path: <accounts@example.com>
+Received: from mx.example.net (unknown [198.51.100.99])
+        by mail.example.com (Postfix) with ESMTP id 4QX1Z2abCdz
+        for <finance@example.com>; Mon, 14 Dec 2026 10:42:17 +0000 (UTC)
+Received-SPF: Softfail (mailfrom) identity=mailfrom; client-ip=198.51.100.99;
+        helo=mx.example.net; envelope-from=accounts@example.com
+Authentication-Results: mail.example.com;
+        spf=softfail smtp.mailfrom=accounts@example.com;
+        dkim=none (message not signed);
+        dmarc=fail (p=none dis=none) header.from=example.com
+From: "Accounts Payable" <accounts@example.com>
+Reply-To: billing.update@example.net
+To: finance@example.com
+Subject: Updated bank details for invoice INV-20431
+Date: Mon, 14 Dec 2026 10:42:10 +0000
+Message-ID: <20261214104210.5521@mx.example.net>
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+
+Hello Finance team,
+
+Our bank details have changed. Please pay invoice INV-20431 (USD 48,750)
+to the new account in the attached form today to avoid late fees.
+
+Regards,
+Accounts Payable
